@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: local('Consolas'); /* Fallback for now */
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-text-main antialiased selection:bg-accent selection:text-white overscroll-none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border-subtle rounded-full border-2 border-canvas;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500;
+} 
+
+.animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

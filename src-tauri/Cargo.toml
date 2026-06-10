@@ -1,0 +1,28 @@
+[package]
+name = "ai-file-search"
+version = "0.1.0"
+description = "AI-powered local file search"
+authors = ["you"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+tauri = { version = "1.5", features = [ "protocol-asset", "fs-all", "shell-open", "dialog-all"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "sqlite"] }
+walkdir = "2.3"
+chrono = "0.4"
+anyhow = "1.0"
+mime_guess = "2.0"
+glob = "0.3"
+lopdf = "0.31"
+sha2 = "0.10"
+hex = "0.4"
+reqwest = { version = "0.13.2", features = ["json"] }
+base64 = "0.22.1"
+zip = "0.6"
+xml-rs = "0.8"
